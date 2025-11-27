@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Thông báo</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #ffffff;
+      font-family: sans-serif;
+    }
+    .text {
+      font-size: 32px;
+      color: #2c7a35;
+      text-align: center;
+    }
+  </style>
+  <script>
+    window.onload = function() {
+      alert("⚠ Bạn đã xác nhận chuyển quyền điều khiển máy này cho người khác thành công");
+    }
+  </script>
+</head>
+<body>
+  <div class="text">✔️ Bạn đã xác nhận chuyển quyền điều khiển máy này cho người khác thành công</div>
+</body>
+</html>
